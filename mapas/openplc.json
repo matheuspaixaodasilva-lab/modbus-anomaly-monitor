@@ -1,0 +1,10 @@
+{
+  "comentario": "OpenPLC Runtime v4: holding registers %QW0..%QW2 (endereços Modbus 0..2, confirmados na tela Address Mapping Reference do Editor). Temperatura em décimos de °C, vibração em centésimos de mm/s. Ver docs/OPENPLC.md.",
+  "unit_id": 1,
+  "funcao": "holding",
+  "variaveis": [
+    {"nome": "temperatura", "endereco": 0, "tipo": "int16",  "escala": 0.1,  "unidade": "°C",   "categoria": "continua"},
+    {"nome": "vibracao",    "endereco": 1, "tipo": "int16",  "escala": 0.01, "unidade": "mm/s", "categoria": "continua"},
+    {"nome": "estado",      "endereco": 2, "tipo": "uint16",                  "categoria": "discreta"}
+  ]
+}

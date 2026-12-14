@@ -1,0 +1,30 @@
+{
+  "comentario": "EXEMPLO de CLP real: input registers (função 0x04), temperatura em int16 com escala 0,1 °C, vibração em float32 com palavras trocadas, estado em outro endereço. Ajuste os endereços ao manual do fabricante (atenção: 30001 = endereço 0).",
+  "unit_id": 1,
+  "funcao": "input",
+  "ordem_palavras": "baixa_primeiro",
+  "variaveis": [
+    {
+      "nome": "temperatura",
+      "endereco": 100,
+      "tipo": "int16",
+      "escala": 0.1,
+      "unidade": "°C",
+      "categoria": "continua"
+    },
+    {
+      "nome": "vibracao",
+      "endereco": 102,
+      "tipo": "float32",
+      "unidade": "mm/s",
+      "categoria": "continua",
+      "sigma_min": 0.01
+    },
+    {
+      "nome": "estado",
+      "endereco": 120,
+      "tipo": "uint16",
+      "categoria": "discreta"
+    }
+  ]
+}

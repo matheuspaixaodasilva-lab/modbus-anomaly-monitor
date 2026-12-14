@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.vscode/
+.env
+
+# arquivos de trabalho do simulador/injetor
+anomalia.txt
+anomalia.txt.tmp
+
+# coletas brutas (podem ser grandes); guarde só o resumo em resultados/
+log.csv
+coleta*.csv
+baseline*.csv
+openplc*.csv
+*.log

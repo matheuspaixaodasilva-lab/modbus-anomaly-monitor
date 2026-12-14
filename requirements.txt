@@ -1,0 +1,5 @@
+numpy>=1.24
+# opcionais
+matplotlib>=3.7   # gráfico do experimento (--grafico)
+pytest>=7.0       # testes
+pymodbus>=3.13.1  # teste de compatibilidade com implementação independente (verificado em 3.13.1 a 3.16.3)

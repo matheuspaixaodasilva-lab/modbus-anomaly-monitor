@@ -1,0 +1,10 @@
+{
+  "comentario": "ESP32 (esp32/esp32_modbus.ino): mesmo mapa do OpenPLC, holding 0..2. Ver esp32/README.md (não executado ainda).",
+  "unit_id": 1,
+  "funcao": "holding",
+  "variaveis": [
+    {"nome": "temperatura", "endereco": 0, "tipo": "int16",  "escala": 0.1,  "unidade": "°C",   "categoria": "continua"},
+    {"nome": "vibracao",    "endereco": 1, "tipo": "int16",  "escala": 0.01, "unidade": "mm/s", "categoria": "continua"},
+    {"nome": "estado",      "endereco": 2, "tipo": "uint16",                  "categoria": "discreta"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "comentario": "Layout do simulador_clp.py (registradores uint16, holding, endereços 0-4).",
+  "unit_id": 1,
+  "funcao": "holding",
+  "variaveis": [
+    {"nome": "frequencia",  "endereco": 0, "tipo": "uint16", "unidade": "Hz",  "categoria": "continua"},
+    {"nome": "temperatura", "endereco": 1, "tipo": "uint16", "unidade": "°C",  "categoria": "continua"},
+    {"nome": "tempo_ciclo", "endereco": 2, "tipo": "uint16", "unidade": "ms",  "categoria": "continua"},
+    {"nome": "status",      "endereco": 3, "tipo": "uint16", "categoria": "discreta"},
+    {"nome": "rotulo_real", "endereco": 4, "tipo": "uint16", "categoria": "rotulo"}
+  ]
+}
